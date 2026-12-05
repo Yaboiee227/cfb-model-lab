@@ -1,34 +1,10 @@
 {
-  "generatedAt": "2026-12-05T17:49:55.275Z",
+  "generatedAt": "2026-12-05T23:29:50.441Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
-    {
-      "eventId": "401858318",
-      "date": "2026-12-05T17:00Z",
-      "homeTeam": "Miami",
-      "awayTeam": "Wake Forest",
-      "kalshi": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      },
-      "polymarket": {
-        "matched": true,
-        "updatedAt": "2026-12-05T17:49:54.848Z",
-        "homeProbability": 1,
-        "awayProbability": 0,
-        "volume": 1847735.8431159994,
-        "liquidity": 1709545.1454800006,
-        "history": [
-          {
-            "ts": "2026-12-05T17:49:54.848Z",
-            "home": 1
-          }
-        ]
-      }
-    },
     {
       "eventId": "401869545",
       "date": "2026-12-05T21:00Z",
@@ -40,14 +16,38 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-05T17:49:55.275Z",
+        "updatedAt": "2026-12-05T23:29:49.666Z",
         "homeProbability": 0,
         "awayProbability": 1,
-        "volume": 1998128.4980000004,
-        "liquidity": 1965631.6371599995,
+        "volume": 4469008.146212999,
+        "liquidity": 1615915.8436800004,
         "history": [
           {
             "ts": "2026-12-05T17:49:55.275Z",
+            "home": 0
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401869534",
+      "date": "2026-12-06T01:00Z",
+      "homeTeam": "Indiana",
+      "awayTeam": "UCLA",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-05T23:29:50.441Z",
+        "homeProbability": 0,
+        "awayProbability": 1,
+        "volume": 2725432.0200239997,
+        "liquidity": 2706390.5715200007,
+        "history": [
+          {
+            "ts": "2026-12-05T23:29:50.441Z",
             "home": 0
           }
         ]
