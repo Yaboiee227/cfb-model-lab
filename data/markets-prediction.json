@@ -1,30 +1,44 @@
 {
-  "generatedAt": "2026-12-17T02:03:06.820Z",
+  "generatedAt": "2026-12-18T15:07:21.108Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
     {
-      "eventId": "401932016",
-      "date": "2026-12-17T00:30Z",
-      "homeTeam": "Fresno St",
-      "awayTeam": "South Alabama",
+      "eventId": "401874405",
+      "date": "2026-12-18T16:00Z",
+      "homeTeam": "FAU",
+      "awayTeam": "UConn",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      }
+    },
+    {
+      "eventId": "401874406",
+      "date": "2026-12-18T19:30Z",
+      "homeTeam": "Alabama",
+      "awayTeam": "Cincinnati",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-17T02:03:06.820Z",
-        "homeProbability": 1,
-        "awayProbability": 0,
-        "volume": 1007032.0076170003,
-        "liquidity": 1306590.7690923503,
+        "updatedAt": "2026-12-18T15:07:21.108Z",
+        "homeProbability": 0,
+        "awayProbability": 1,
+        "volume": 77128.64434999999,
+        "liquidity": 1163541.1349405397,
         "history": [
           {
-            "ts": "2026-12-16T21:56:43.127Z",
-            "home": 1
+            "ts": "2026-12-18T15:07:21.108Z",
+            "home": 0
           }
         ]
       }
