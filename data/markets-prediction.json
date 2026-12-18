@@ -1,24 +1,10 @@
 {
-  "generatedAt": "2026-12-18T15:07:21.108Z",
+  "generatedAt": "2026-12-18T19:43:11.360Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
-    {
-      "eventId": "401874405",
-      "date": "2026-12-18T16:00Z",
-      "homeTeam": "FAU",
-      "awayTeam": "UConn",
-      "kalshi": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      },
-      "polymarket": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      }
-    },
     {
       "eventId": "401874406",
       "date": "2026-12-18T19:30Z",
@@ -30,15 +16,39 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-18T15:07:21.108Z",
+        "updatedAt": "2026-12-18T19:43:10.841Z",
         "homeProbability": 0,
         "awayProbability": 1,
-        "volume": 77128.64434999999,
-        "liquidity": 1163541.1349405397,
+        "volume": 1391187.7865150005,
+        "liquidity": 689623.2623175199,
         "history": [
           {
             "ts": "2026-12-18T15:07:21.108Z",
             "home": 0
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401874295",
+      "date": "2026-12-19T01:00Z",
+      "homeTeam": "BYU",
+      "awayTeam": "Indiana",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-18T19:43:11.360Z",
+        "homeProbability": 0.5,
+        "awayProbability": 0.5,
+        "volume": 361129.732471,
+        "liquidity": 2127413.6634983807,
+        "history": [
+          {
+            "ts": "2026-12-18T19:43:11.360Z",
+            "home": 0.5
           }
         ]
       }
