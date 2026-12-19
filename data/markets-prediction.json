@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T13:37:49.264Z",
+  "generatedAt": "2026-12-19T17:53:55.757Z",
   "sources": [
     "kalshi",
     "polymarket"
@@ -16,17 +16,45 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-19T13:37:49.264Z",
+        "updatedAt": "2026-12-19T17:53:54.570Z",
         "homeProbability": 1,
         "awayProbability": 0,
-        "volume": 6187208.9055079855,
-        "liquidity": 2944312.5422706003,
+        "volume": 8533677.44304399,
+        "liquidity": 2279442.8574532103,
         "history": [
           {
             "ts": "2026-12-19T13:37:49.264Z",
             "home": 1
           }
         ]
+      }
+    },
+    {
+      "eventId": "401874297",
+      "date": "2026-12-19T20:30Z",
+      "homeTeam": "Texas",
+      "awayTeam": "Boise St",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      }
+    },
+    {
+      "eventId": "401935634",
+      "date": "2026-12-19T21:00Z",
+      "homeTeam": "S Dakota St",
+      "awayTeam": "South Dakota",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
       }
     }
   ],
