@@ -1,34 +1,10 @@
 {
-  "generatedAt": "2026-12-19T17:53:55.757Z",
+  "generatedAt": "2026-12-19T20:44:47.262Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
-    {
-      "eventId": "401874296",
-      "date": "2026-12-19T17:00Z",
-      "homeTeam": "Tennessee",
-      "awayTeam": "Iowa",
-      "kalshi": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      },
-      "polymarket": {
-        "matched": true,
-        "updatedAt": "2026-12-19T17:53:54.570Z",
-        "homeProbability": 1,
-        "awayProbability": 0,
-        "volume": 8533677.44304399,
-        "liquidity": 2279442.8574532103,
-        "history": [
-          {
-            "ts": "2026-12-19T13:37:49.264Z",
-            "home": 1
-          }
-        ]
-      }
-    },
     {
       "eventId": "401874297",
       "date": "2026-12-19T20:30Z",
@@ -48,6 +24,44 @@
       "date": "2026-12-19T21:00Z",
       "homeTeam": "S Dakota St",
       "awayTeam": "South Dakota",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      }
+    },
+    {
+      "eventId": "401874298",
+      "date": "2026-12-20T00:30Z",
+      "homeTeam": "Miami",
+      "awayTeam": "Texas Tech",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-19T20:44:46.987Z",
+        "homeProbability": 0.5,
+        "awayProbability": 0.5,
+        "volume": 218561.63972099993,
+        "liquidity": 2505977.25705589,
+        "history": [
+          {
+            "ts": "2026-12-19T20:44:46.987Z",
+            "home": 0.5
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401935635",
+      "date": "2026-12-20T01:00Z",
+      "homeTeam": "Montana St",
+      "awayTeam": "SF Austin",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
