@@ -1,29 +1,39 @@
 {
-  "generatedAt": "2026-12-21T16:49:38.366Z",
+  "generatedAt": "2026-12-22T17:57:52.603Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
     {
-      "eventId": "401874407",
-      "date": "2026-12-21T16:00Z",
-      "homeTeam": "MTSU",
-      "awayTeam": "App State",
+      "eventId": "401874409",
+      "date": "2026-12-22T18:30Z",
+      "homeTeam": "Miami OH",
+      "awayTeam": "Delaware",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
       },
       "polymarket": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
+        "matched": true,
+        "updatedAt": "2026-12-22T17:57:52.059Z",
+        "homeProbability": 0.5,
+        "awayProbability": 0.5,
+        "volume": 504839.1680289999,
+        "liquidity": 3041825.8807814904,
+        "history": [
+          {
+            "ts": "2026-12-22T17:57:52.059Z",
+            "home": 0.5
+          }
+        ]
       }
     },
     {
-      "eventId": "401874408",
-      "date": "2026-12-21T19:30Z",
-      "homeTeam": "Texas St",
-      "awayTeam": "W Michigan",
+      "eventId": "401874410",
+      "date": "2026-12-22T22:00Z",
+      "homeTeam": "GA Southern",
+      "awayTeam": "Toledo",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
