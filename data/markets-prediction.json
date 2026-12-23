@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T02:58:15.037Z",
+  "generatedAt": "2026-12-23T16:52:32.869Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
     {
-      "eventId": "401874411",
-      "date": "2026-12-23T01:40Z",
-      "homeTeam": "Washington",
-      "awayTeam": "Arizona St",
+      "eventId": "401874412",
+      "date": "2026-12-23T19:00Z",
+      "homeTeam": "Jax State",
+      "awayTeam": "Louisiana",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
@@ -17,6 +17,30 @@
       "polymarket": {
         "matched": false,
         "error": "No market listed / no reliable match"
+      }
+    },
+    {
+      "eventId": "401874413",
+      "date": "2026-12-23T22:30Z",
+      "homeTeam": "Air Force",
+      "awayTeam": "UTSA",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-23T16:52:32.868Z",
+        "homeProbability": 0,
+        "awayProbability": 1,
+        "volume": 77469.246787,
+        "liquidity": 2216923.7973647607,
+        "history": [
+          {
+            "ts": "2026-12-23T16:52:32.868Z",
+            "home": 0
+          }
+        ]
       }
     }
   ],
