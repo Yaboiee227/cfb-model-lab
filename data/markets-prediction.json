@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T15:44:15.975Z",
+  "generatedAt": "2026-12-24T20:53:26.187Z",
   "sources": [
     "kalshi",
     "polymarket"
@@ -16,17 +16,35 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-24T15:44:15.975Z",
-        "homeProbability": 0.485,
-        "awayProbability": 0.515,
-        "volume": 89711.473809,
-        "liquidity": 2307793.2143457895,
+        "updatedAt": "2026-12-24T20:53:25.884Z",
+        "homeProbability": 0.525,
+        "awayProbability": 0.475,
+        "volume": 1259950.2226030005,
+        "liquidity": 2043999.4095600904,
         "history": [
           {
             "ts": "2026-12-24T15:44:15.975Z",
             "home": 0.485
+          },
+          {
+            "ts": "2026-12-24T20:53:25.884Z",
+            "home": 0.525
           }
         ]
+      }
+    },
+    {
+      "eventId": "401874416",
+      "date": "2026-12-25T00:00Z",
+      "homeTeam": "UNLV",
+      "awayTeam": "San Diego St",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
       }
     }
   ],
