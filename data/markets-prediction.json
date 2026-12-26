@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T13:37:46.300Z",
+  "generatedAt": "2026-12-26T18:21:20.201Z",
   "sources": [
     "kalshi",
     "polymarket"
@@ -16,11 +16,11 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-26T13:37:46.016Z",
+        "updatedAt": "2026-12-26T18:21:19.334Z",
         "homeProbability": 0,
         "awayProbability": 1,
-        "volume": 1346642.3096140001,
-        "liquidity": 1628512.72884337,
+        "volume": 2027464.4759000002,
+        "liquidity": 1549394.7272837898,
         "history": [
           {
             "ts": "2026-12-26T13:37:46.016Z",
@@ -40,17 +40,59 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-26T13:37:46.300Z",
-        "homeProbability": 0.54,
-        "awayProbability": 0.46,
-        "volume": 54418.347742000005,
-        "liquidity": 1144695.4875915002,
+        "updatedAt": "2026-12-26T18:21:19.602Z",
+        "homeProbability": 0.405,
+        "awayProbability": 0.595,
+        "volume": 198292.81809600006,
+        "liquidity": 3122185.8296998693,
         "history": [
           {
             "ts": "2026-12-26T13:37:46.300Z",
             "home": 0.54
+          },
+          {
+            "ts": "2026-12-26T18:21:19.602Z",
+            "home": 0.405
           }
         ]
+      }
+    },
+    {
+      "eventId": "401874419",
+      "date": "2026-12-26T20:30Z",
+      "homeTeam": "North Carolina",
+      "awayTeam": "Illinois",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-26T18:21:19.905Z",
+        "homeProbability": 0.58,
+        "awayProbability": 0.42,
+        "volume": 65303.10401000001,
+        "liquidity": 2601744.20721973,
+        "history": [
+          {
+            "ts": "2026-12-26T18:21:19.905Z",
+            "home": 0.58
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401874420",
+      "date": "2026-12-26T22:30Z",
+      "homeTeam": "C Michigan",
+      "awayTeam": "Marshall",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
       }
     }
   ],
