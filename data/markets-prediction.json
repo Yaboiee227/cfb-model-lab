@@ -1,22 +1,56 @@
 {
-  "generatedAt": "2026-12-25T00:57:59.301Z",
+  "generatedAt": "2026-12-26T13:37:46.300Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
     {
-      "eventId": "401874416",
-      "date": "2026-12-25T00:00Z",
-      "homeTeam": "UNLV",
-      "awayTeam": "San Diego St",
+      "eventId": "401874417",
+      "date": "2026-12-26T17:00Z",
+      "homeTeam": "Northwestern",
+      "awayTeam": "Virginia",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
       },
       "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-26T13:37:46.016Z",
+        "homeProbability": 0,
+        "awayProbability": 1,
+        "volume": 1346642.3096140001,
+        "liquidity": 1628512.72884337,
+        "history": [
+          {
+            "ts": "2026-12-26T13:37:46.016Z",
+            "home": 0
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401874418",
+      "date": "2026-12-26T19:00Z",
+      "homeTeam": "Pitt",
+      "awayTeam": "James Madison",
+      "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-26T13:37:46.300Z",
+        "homeProbability": 0.54,
+        "awayProbability": 0.46,
+        "volume": 54418.347742000005,
+        "liquidity": 1144695.4875915002,
+        "history": [
+          {
+            "ts": "2026-12-26T13:37:46.300Z",
+            "home": 0.54
+          }
+        ]
       }
     }
   ],
