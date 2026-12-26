@@ -1,34 +1,10 @@
 {
-  "generatedAt": "2026-12-26T18:21:20.201Z",
+  "generatedAt": "2026-12-26T22:08:34.845Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
-    {
-      "eventId": "401874417",
-      "date": "2026-12-26T17:00Z",
-      "homeTeam": "Northwestern",
-      "awayTeam": "Virginia",
-      "kalshi": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      },
-      "polymarket": {
-        "matched": true,
-        "updatedAt": "2026-12-26T18:21:19.334Z",
-        "homeProbability": 0,
-        "awayProbability": 1,
-        "volume": 2027464.4759000002,
-        "liquidity": 1549394.7272837898,
-        "history": [
-          {
-            "ts": "2026-12-26T13:37:46.016Z",
-            "home": 0
-          }
-        ]
-      }
-    },
     {
       "eventId": "401874418",
       "date": "2026-12-26T19:00Z",
@@ -40,11 +16,11 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-26T18:21:19.602Z",
-        "homeProbability": 0.405,
-        "awayProbability": 0.595,
-        "volume": 198292.81809600006,
-        "liquidity": 3122185.8296998693,
+        "updatedAt": "2026-12-26T22:08:33.994Z",
+        "homeProbability": 0.35,
+        "awayProbability": 0.65,
+        "volume": 1064196.1663160003,
+        "liquidity": 1923585.12965,
         "history": [
           {
             "ts": "2026-12-26T13:37:46.300Z",
@@ -53,6 +29,10 @@
           {
             "ts": "2026-12-26T18:21:19.602Z",
             "home": 0.405
+          },
+          {
+            "ts": "2026-12-26T22:08:33.994Z",
+            "home": 0.35
           }
         ]
       }
@@ -68,15 +48,19 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-26T18:21:19.905Z",
-        "homeProbability": 0.58,
-        "awayProbability": 0.42,
-        "volume": 65303.10401000001,
-        "liquidity": 2601744.20721973,
+        "updatedAt": "2026-12-26T22:08:34.291Z",
+        "homeProbability": 0.65,
+        "awayProbability": 0.35,
+        "volume": 351256.58313999994,
+        "liquidity": 2364111.6867703507,
         "history": [
           {
             "ts": "2026-12-26T18:21:19.905Z",
             "home": 0.58
+          },
+          {
+            "ts": "2026-12-26T22:08:34.291Z",
+            "home": 0.65
           }
         ]
       }
@@ -93,6 +77,30 @@
       "polymarket": {
         "matched": false,
         "error": "No market listed / no reliable match"
+      }
+    },
+    {
+      "eventId": "401874422",
+      "date": "2026-12-27T00:30Z",
+      "homeTeam": "UCF",
+      "awayTeam": "Minnesota",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-26T22:08:34.845Z",
+        "homeProbability": 0.53,
+        "awayProbability": 0.47,
+        "volume": 71467.242927,
+        "liquidity": 2613419.0464032893,
+        "history": [
+          {
+            "ts": "2026-12-26T22:08:34.845Z",
+            "home": 0.53
+          }
+        ]
       }
     }
   ],
