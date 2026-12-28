@@ -1,48 +1,54 @@
 {
-  "generatedAt": "2026-12-27T01:27:38.131Z",
+  "generatedAt": "2026-12-28T20:51:40.041Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
     {
-      "eventId": "401874420",
-      "date": "2026-12-26T22:30Z",
-      "homeTeam": "C Michigan",
-      "awayTeam": "Marshall",
-      "kalshi": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      },
-      "polymarket": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      }
-    },
-    {
-      "eventId": "401874422",
-      "date": "2026-12-27T00:30Z",
-      "homeTeam": "UCF",
-      "awayTeam": "Minnesota",
+      "eventId": "401874423",
+      "date": "2026-12-28T19:00Z",
+      "homeTeam": "Virginia Tech",
+      "awayTeam": "Army",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2026-12-27T01:27:38.130Z",
-        "homeProbability": 0.44,
-        "awayProbability": 0.56,
-        "volume": 353038.955035,
-        "liquidity": 936274.6589599999,
+        "updatedAt": "2026-12-28T20:51:39.743Z",
+        "homeProbability": 0.505,
+        "awayProbability": 0.495,
+        "volume": 1670043.746652,
+        "liquidity": 2540007.310426645,
         "history": [
           {
-            "ts": "2026-12-26T22:08:34.845Z",
-            "home": 0.53
-          },
+            "ts": "2026-12-28T20:51:39.743Z",
+            "home": 0.505
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401915453",
+      "date": "2026-12-28T22:00Z",
+      "homeTeam": "Arizona",
+      "awayTeam": "Duke",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2026-12-28T20:51:40.041Z",
+        "homeProbability": 0,
+        "awayProbability": 1,
+        "volume": 3043891.9550570003,
+        "liquidity": 2577673.4313809294,
+        "history": [
           {
-            "ts": "2026-12-27T01:27:38.130Z",
-            "home": 0.44
+            "ts": "2026-12-28T20:51:40.041Z",
+            "home": 0
           }
         ]
       }
