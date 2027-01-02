@@ -1,34 +1,10 @@
 {
-  "generatedAt": "2027-01-02T17:09:39.844Z",
+  "generatedAt": "2027-01-02T21:38:20.973Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
-    {
-      "eventId": "401874432",
-      "date": "2027-01-02T17:00Z",
-      "homeTeam": "Wisconsin",
-      "awayTeam": "Oklahoma",
-      "kalshi": {
-        "matched": false,
-        "error": "No market listed / no reliable match"
-      },
-      "polymarket": {
-        "matched": true,
-        "updatedAt": "2027-01-02T17:09:38.855Z",
-        "homeProbability": 0.545,
-        "awayProbability": 0.455,
-        "volume": 328087.003288,
-        "liquidity": 1703441.0654000004,
-        "history": [
-          {
-            "ts": "2027-01-02T17:09:38.855Z",
-            "home": 0.545
-          }
-        ]
-      }
-    },
     {
       "eventId": "401874321",
       "date": "2027-01-02T21:00Z",
@@ -40,11 +16,11 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2027-01-02T17:09:39.175Z",
+        "updatedAt": "2027-01-02T21:38:19.877Z",
         "homeProbability": 0,
         "awayProbability": 1,
-        "volume": 602146.389857,
-        "liquidity": 1687090.37357242,
+        "volume": 1901673.1412170005,
+        "liquidity": 2460671.5142470608,
         "history": [
           {
             "ts": "2027-01-02T17:09:39.175Z",
@@ -64,11 +40,11 @@
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2027-01-02T17:09:39.479Z",
+        "updatedAt": "2027-01-02T21:38:20.155Z",
         "homeProbability": 1,
         "awayProbability": 0,
-        "volume": 57956.050773999996,
-        "liquidity": 1302651.7496352498,
+        "volume": 411290.77171299997,
+        "liquidity": 1134133.9438300002,
         "history": [
           {
             "ts": "2027-01-02T17:09:39.479Z",
@@ -89,6 +65,30 @@
       "polymarket": {
         "matched": false,
         "error": "No market listed / no reliable match"
+      }
+    },
+    {
+      "eventId": "401874395",
+      "date": "2027-01-03T00:50Z",
+      "homeTeam": "LSU",
+      "awayTeam": "Iowa State",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2027-01-02T21:38:20.973Z",
+        "homeProbability": 0.5,
+        "awayProbability": 0.5,
+        "volume": 121304.474302,
+        "liquidity": 1597242.29643871,
+        "history": [
+          {
+            "ts": "2027-01-02T21:38:20.973Z",
+            "home": 0.5
+          }
+        ]
       }
     }
   ],
