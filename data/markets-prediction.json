@@ -1,32 +1,94 @@
 {
-  "generatedAt": "2027-01-01T23:31:24.340Z",
+  "generatedAt": "2027-01-02T17:09:39.844Z",
   "sources": [
     "kalshi",
     "polymarket"
   ],
   "games": [
     {
-      "eventId": "401874342",
-      "date": "2027-01-01T21:00Z",
-      "homeTeam": "Georgia",
-      "awayTeam": "BYU",
+      "eventId": "401874432",
+      "date": "2027-01-02T17:00Z",
+      "homeTeam": "Wisconsin",
+      "awayTeam": "Oklahoma",
       "kalshi": {
         "matched": false,
         "error": "No market listed / no reliable match"
       },
       "polymarket": {
         "matched": true,
-        "updatedAt": "2027-01-01T23:31:24.340Z",
-        "homeProbability": 0,
-        "awayProbability": 1,
-        "volume": 3448432.534034001,
-        "liquidity": 2911636.809580969,
+        "updatedAt": "2027-01-02T17:09:38.855Z",
+        "homeProbability": 0.545,
+        "awayProbability": 0.455,
+        "volume": 328087.003288,
+        "liquidity": 1703441.0654000004,
         "history": [
           {
-            "ts": "2027-01-01T18:08:59.182Z",
+            "ts": "2027-01-02T17:09:38.855Z",
+            "home": 0.545
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401874321",
+      "date": "2027-01-02T21:00Z",
+      "homeTeam": "Wake Forest",
+      "awayTeam": "Texas",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2027-01-02T17:09:39.175Z",
+        "homeProbability": 0,
+        "awayProbability": 1,
+        "volume": 602146.389857,
+        "liquidity": 1687090.37357242,
+        "history": [
+          {
+            "ts": "2027-01-02T17:09:39.175Z",
             "home": 0
           }
         ]
+      }
+    },
+    {
+      "eventId": "401874433",
+      "date": "2027-01-02T21:00Z",
+      "homeTeam": "Louisiana Tech",
+      "awayTeam": "Memphis",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": true,
+        "updatedAt": "2027-01-02T17:09:39.479Z",
+        "homeProbability": 1,
+        "awayProbability": 0,
+        "volume": 57956.050773999996,
+        "liquidity": 1302651.7496352498,
+        "history": [
+          {
+            "ts": "2027-01-02T17:09:39.479Z",
+            "home": 1
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "401923399",
+      "date": "2027-01-02T21:30Z",
+      "homeTeam": "N Dakota St",
+      "awayTeam": "Ohio",
+      "kalshi": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
+      },
+      "polymarket": {
+        "matched": false,
+        "error": "No market listed / no reliable match"
       }
     }
   ],
